@@ -14,33 +14,58 @@
   <nav><a class="brand" href="../"><img src="../assets/icon.png" alt="">melo</a></nav>
   <main class="doc">
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated: November 22, 2026</p>
+    <p class="date">Last updated: December 6, 2026</p>
 
-    <p>This policy explains what information melo ("the app", "we") collects, how it's used, and your choices. melo lets you save audio from links you share into the app or from files on your device, then loop, trim and organize it into playlists.</p>
-
-    <h2>Information we don't collect</h2>
-    <p>melo does not require an account. We don't ask for your name, phone number, contacts or precise location.</p>
+    <p>This policy explains what information melo ("the app", "we") collects on iPhone and Android, how it's used, who it's shared with, and your choices. melo lets you save audio from links you share into the app or from files on your device, then loop, trim and organize it into playlists, and browse and post sounds in Discover.</p>
 
     <h2>Content you save</h2>
-    <p>Audio, covers, trims and playlists you create are stored on your device. Imports from Photos or Files are processed entirely on your device. If you delete the app, this data is deleted too, except for any device backups you control through your phone's settings.</p>
+    <p>Audio, covers, trims and playlists in your library are stored on your device. Imports from Photos or Files are processed entirely on your device. If you delete the app, this data is deleted too, except for any device backups you control through your phone's settings. Your library is never uploaded unless you choose to post a sound to Discover.</p>
+
+    <h2>Accounts</h2>
+    <p>You can use melo without signing in. The first time you open the app, melo creates an anonymous account on our backend (hosted by Supabase), identified only by a random account ID, so Discover and usage limits work.</p>
+    <p>You can optionally sign in with Apple (iPhone) or Google (Android) to make that account permanent. We receive the account identifier Apple or Google provides. We never receive your Apple or Google password, and we only receive your email address if Apple or Google shares it with us.</p>
+    <p>In your profile you can add a username, display name and profile picture (a preset avatar or a photo you upload), and pick your "vibes" (music categories you like). Your username, display name, profile picture and Discover posts are visible to other melo users.</p>
+
+    <h2>Discover</h2>
+    <p>If you post or interact in Discover, we store:</p>
+    <ul>
+      <li>your posts: title, category, tags, the original TikTok link, the clip (up to 60 seconds), its cover and an audio fingerprint;</li>
+      <li>your likes, saves, plays and skips, reports, blocks and public playlists.</li>
+    </ul>
+    <p>We use this to run Discover: to show and rank sounds, show counts, recommend sounds, enforce limits and moderate content. The audio fingerprint lets us detect duplicates and keep sounds removed for copyright from being posted again. Clips and covers are stored with Cloudflare R2, and the rest with Supabase. Only post sounds you have the right to share.</p>
 
     <h2>Links you import</h2>
-    <p>When you share or paste a link into melo, the link is sent to our server, which retrieves the media so the app can extract the audio. To make imports faster and more reliable, our server may store a processed copy of the audio and cover for a given public video so repeat requests for the same video load quickly. This stored copy is not linked to your identity. We keep basic, short-lived server logs (such as request time, the link requested and technical error details) to run and secure the service and fix bugs.</p>
+    <p>When you share or paste a link into melo, the link is sent to our import server (hosted by Fly.io), which retrieves the media so the app can extract the audio. To make imports faster and more reliable, the server may store a processed copy of the audio and cover for a given public video so repeat requests for the same video load quickly. This stored copy is not linked to your identity. We keep basic, short-lived server logs (such as request time, the link requested, a random app installation ID and technical error details) and short-lived IP-based counters to limit abuse, run and secure the service and fix bugs.</p>
+
+    <h2>App and device checks (Android)</h2>
+    <p>To protect melo and its servers from modified or copied versions of the app, the Android app asks Google Play Integrity for a short-lived verdict with link imports and Discover requests. The verdict says whether the request comes from the genuine melo app installed from Google Play on a genuine device. Google processes device and app information to produce it; we use the verdict only to decide whether to serve the request and keep it in short-lived logs.</p>
 
     <h2>Advertising</h2>
-    <p>The free version of melo shows ads served by Google AdMob. To show and measure ads, Google may collect information such as your device's advertising identifier (on iPhone, only if you allow tracking when asked), IP address, approximate location derived from your IP, device and app information, and ad interactions. If you decline tracking, you may still see non-personalized ads. Users in the EEA, UK and Switzerland are asked for consent where required, and you can change your choice in the app's settings. Learn more about how Google uses data at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. melo+ subscribers don't see ads.</p>
+    <p>The free version of melo shows ads served by Google AdMob. To show and measure ads, Google may collect information such as your device's advertising identifier (on iPhone, only if you allow tracking when asked), IP address, approximate location derived from your IP, device and app information, ad interactions and diagnostic information. If you decline tracking or personalized ads, you may still see non-personalized ads. Users in the EEA, UK and Switzerland are asked for consent where required, and you can change your choice in the app's settings (Ad privacy choices). Learn more about how Google uses data at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. melo+ members don't see ads.</p>
 
     <h2>Purchases</h2>
-    <p>Apple handles iOS purchases. On Android, Stripe processes payments through its hosted checkout. We do not receive or store full card numbers. We receive and store the checkout email, Stripe customer reference, plan and purchase status, and a randomly generated app installation ID so we can provide melo+ access and help with billing. Learn more in <a href="https://stripe.com/privacy">Stripe’s Privacy Policy</a>.</p>
+    <p>melo+ purchases are handled by Apple (App Store) on iPhone and Google Play on Android. We never receive your card or payment details. On Android, to confirm a purchase is genuine and still active, we send its purchase token to Google and store the product, its status, its expiry date and a one-way hash of the token, linked to your account.</p>
+
+    <h2>Notifications</h2>
+    <p>melo's reminders (for example about an unfinished import or your weekly top sound) are scheduled on your device. You can turn them off in the app's settings or your phone's settings.</p>
 
     <h2>Bug reports and support</h2>
     <p>If you contact us or submit a bug report, we receive the information you choose to send (for example your email address, message and device model) and use it only to respond and fix issues. Our bug form is hosted by Tally.</p>
 
+    <h2>Who we share data with</h2>
+    <p>We don't sell your personal information. We share it only with the service providers named above, which process it for us (Supabase, Cloudflare, Fly.io, Tally), with Google for ads, Play Integrity and Play purchases, with Apple for App Store purchases and Sign in with Apple, and when required by law. Discover content you post is visible to other users.</p>
+
+    <h2>Security and retention</h2>
+    <p>Data sent between the app and our services is encrypted in transit (HTTPS). Account and Discover data is kept until you delete it or delete your account. Server logs and abuse counters are kept only briefly. Deleted data can remain in encrypted backups for a short time until they are overwritten.</p>
+
+    <h2>Deleting your account and data</h2>
+    <p>You can delete your account in the app (Profile, then Delete account). This deletes your profile, profile picture, Discover posts and activity from our servers. Sounds stored only on your device are not affected. You can also request deletion without the app: see <a href="../delete-account/">getmelomusic.app/delete-account</a>.</p>
+
     <h2>Children</h2>
-    <p>melo is not directed at children under 13, and we don't knowingly collect personal information from them. If you believe a child has provided us information, contact us and we'll delete it.</p>
+    <p>melo is not directed at children under 13, and we don't knowingly collect personal information from them. If you believe a child has created an account or provided us information, contact us and we'll delete it.</p>
 
     <h2>Your rights</h2>
-    <p>Depending on where you live, you may have rights to access, correct or delete personal information, or to object to certain processing. Contact us and we'll help. You can also reset your advertising identifier or limit ad tracking in your device settings.</p>
+    <p>Depending on where you live, you may have rights to access, correct, export or delete personal information, or to object to certain processing. Contact us and we'll help. You can also reset your advertising identifier or limit ad tracking in your device settings.</p>
 
     <h2>Changes</h2>
     <p>If we change how melo handles data, we'll update this page and the date above before the change takes effect.</p>
