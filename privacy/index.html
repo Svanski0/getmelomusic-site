@@ -14,16 +14,21 @@
   <nav><a class="brand" href="../"><img src="../assets/icon.png" alt="">melo</a></nav>
   <main class="doc">
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated: December 6, 2026</p>
+    <p class="date">Last updated: December 16, 2026</p>
 
     <p>This policy explains what information melo ("the app", "we") collects on iPhone and Android, how it's used, who it's shared with, and your choices. melo lets you save audio from links you share into the app or from files on your device, then loop, trim and organize it into playlists, and browse and post sounds in Discover.</p>
 
     <h2>Content you save</h2>
-    <p>Audio, covers, trims and playlists in your library are stored on your device. Imports from Photos or Files are processed entirely on your device. If you delete the app, this data is deleted too, except for any device backups you control through your phone's settings. Your library is never uploaded unless you choose to post a sound to Discover.</p>
+    <p>Audio, covers, trims and playlists in your library are stored on your device. Imports from Photos or Files are processed entirely on your device. If you delete the app, this data is deleted from your phone, except for any device backups you control through your phone's settings.</p>
+
+    <h2>Backup and sync (melo+)</h2>
+    <p>If you have melo+, sign in and turn on "Back up this library", melo stores a list of your library on our backend (hosted by Supabase) so you can get it back on a new phone and keep your phones in sync. That list contains, for each sound: its title, creator name, the link it was saved from (if any), whether it's a favorite, when you added it, and its playback settings (speed, loop count, trim and fades). It also contains your playlists: their names, order and which sounds are in them.</p>
+    <p>Your audio files and cover images are not uploaded. To restore a sound, melo downloads it again from its link.</p>
+    <p>Your backup is private to your account. Turning backup off stops new uploads but doesn't erase what's already stored, and a sound you delete can remain in the backup marked as deleted. Deleting your account erases the backup.</p>
 
     <h2>Accounts</h2>
     <p>You can use melo without signing in. The first time you open the app, melo creates an anonymous account on our backend (hosted by Supabase), identified only by a random account ID, so Discover and usage limits work.</p>
-    <p>You can optionally sign in with Apple (iPhone) or Google (Android) to make that account permanent. We receive the account identifier Apple or Google provides. We never receive your Apple or Google password, and we only receive your email address if Apple or Google shares it with us.</p>
+    <p>You can optionally sign in with Apple or Google to make that account permanent. We receive the account identifier Apple or Google provides. We never receive your Apple or Google password, and we only receive your email address if Apple or Google shares it with us.</p>
     <p>In your profile you can add a username, display name and profile picture (a preset avatar or a photo you upload), and pick your "vibes" (music categories you like). Your username, display name, profile picture and Discover posts are visible to other melo users.</p>
 
     <h2>Discover</h2>
@@ -44,7 +49,7 @@
     <p>The free version of melo shows ads served by Google AdMob. To show and measure ads, Google may collect information such as your device's advertising identifier (on iPhone, only if you allow tracking when asked), IP address, approximate location derived from your IP, device and app information, ad interactions and diagnostic information. If you decline tracking or personalized ads, you may still see non-personalized ads. Users in the EEA, UK and Switzerland are asked for consent where required, and you can change your choice in the app's settings (Ad privacy choices). Learn more about how Google uses data at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. melo+ members don't see ads.</p>
 
     <h2>Purchases</h2>
-    <p>melo+ purchases are handled by Apple (App Store) on iPhone and Google Play on Android. We never receive your card or payment details. On Android, to confirm a purchase is genuine and still active, we send its purchase token to Google and store the product, its status, its expiry date and a one-way hash of the token, linked to your account.</p>
+    <p>melo+ purchases are handled by Apple (App Store) on iPhone and Google Play on Android. We never receive your card or payment details. On Android, to confirm a purchase is genuine and still active, we send its purchase token to Google and store the product, its status, its expiry date and a one-way hash of the token, linked to your account. On iPhone, if you use backup and sync, we check the signed purchase record from Apple and store the product, its status, its expiry date and a one-way hash of the transaction ID, linked to your account.</p>
 
     <h2>Notifications</h2>
     <p>melo's reminders (for example about an unfinished import or your weekly top sound) are scheduled on your device. You can turn them off in the app's settings or your phone's settings.</p>
@@ -56,10 +61,10 @@
     <p>We don't sell your personal information. We share it only with the service providers named above, which process it for us (Supabase, Cloudflare, Fly.io, Tally), with Google for ads, Play Integrity and Play purchases, with Apple for App Store purchases and Sign in with Apple, and when required by law. Discover content you post is visible to other users.</p>
 
     <h2>Security and retention</h2>
-    <p>Data sent between the app and our services is encrypted in transit (HTTPS). Account and Discover data is kept until you delete it or delete your account. Server logs and abuse counters are kept only briefly. Deleted data can remain in encrypted backups for a short time until they are overwritten.</p>
+    <p>Data sent between the app and our services is encrypted in transit (HTTPS). Account, backup and Discover data is kept until you delete it or delete your account. Server logs and abuse counters are kept only briefly. Deleted data can remain in encrypted backups for a short time until they are overwritten.</p>
 
     <h2>Deleting your account and data</h2>
-    <p>You can delete your account in the app (Profile, then Delete account). This deletes your profile, profile picture, Discover posts and activity from our servers. Sounds stored only on your device are not affected. You can also request deletion without the app: see <a href="../delete-account/">getmelomusic.app/delete-account</a>.</p>
+    <p>You can delete your account in the app (Profile, then Delete account). This deletes your profile, profile picture, library backup, Discover posts and activity from our servers. Sounds stored only on your device are not affected. You can also request deletion without the app: see <a href="../delete-account/">getmelomusic.app/delete-account</a>.</p>
 
     <h2>Children</h2>
     <p>melo is not directed at children under 13, and we don't knowingly collect personal information from them. If you believe a child has created an account or provided us information, contact us and we'll delete it.</p>
