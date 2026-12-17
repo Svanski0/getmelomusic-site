@@ -29,13 +29,14 @@
     <h2>Accounts</h2>
     <p>You can use melo without signing in. The first time you open the app, melo creates an anonymous account on our backend (hosted by Supabase), identified only by a random account ID, so Discover and usage limits work.</p>
     <p>You can optionally sign in with Apple or Google to make that account permanent. We receive the account identifier Apple or Google provides. We never receive your Apple or Google password, and we only receive your email address if Apple or Google shares it with us.</p>
-    <p>In your profile you can add a username, display name and profile picture (a preset avatar or a photo you upload), and pick your "vibes" (music categories you like). Your username, display name, profile picture and Discover posts are visible to other melo users.</p>
+    <p>In your profile you can add a username, display name, short bio and profile picture (a preset avatar or a photo you upload), and pick your "vibes" (music categories you like). Once you have a username, other melo users can find you by it and see your public profile: your username, display name, bio, profile picture, when you joined, your Discover posts and their like and save counts, your public playlists, how many people follow you and how many you follow, and whether you have melo+.</p>
 
     <h2>Discover</h2>
     <p>If you post or interact in Discover, we store:</p>
     <ul>
       <li>your posts: title, category, tags, the original TikTok link, the clip (up to 60 seconds), its cover and an audio fingerprint;</li>
-      <li>your likes, saves, plays and skips, reports, blocks and public playlists.</li>
+      <li>your likes, saves, plays and skips, reports, blocks and public playlists;</li>
+      <li>the people you follow and the people who follow you.</li>
     </ul>
     <p>We use this to run Discover: to show and rank sounds, show counts, recommend sounds, enforce limits and moderate content. The audio fingerprint lets us detect duplicates and keep sounds removed for copyright from being posted again. Clips and covers are stored with Cloudflare R2, and the rest with Supabase. Only post sounds you have the right to share.</p>
 
@@ -64,7 +65,7 @@
     <p>Data sent between the app and our services is encrypted in transit (HTTPS). Account, backup and Discover data is kept until you delete it or delete your account. Server logs and abuse counters are kept only briefly. Deleted data can remain in encrypted backups for a short time until they are overwritten.</p>
 
     <h2>Deleting your account and data</h2>
-    <p>You can delete your account in the app (Profile, then Delete account). This deletes your profile, profile picture, library backup, Discover posts and activity from our servers. Sounds stored only on your device are not affected. You can also request deletion without the app: see <a href="../delete-account/">getmelomusic.app/delete-account</a>.</p>
+    <p>You can delete your account in the app (Profile, then Delete account). This deletes your profile (including your bio), profile picture, library backup, follows, Discover posts and activity from our servers. Sounds stored only on your device are not affected. You can also request deletion without the app: see <a href="../delete-account/">getmelomusic.app/delete-account</a>.</p>
 
     <h2>Children</h2>
     <p>melo is not directed at children under 13, and we don't knowingly collect personal information from them. If you believe a child has created an account or provided us information, contact us and we'll delete it.</p>
