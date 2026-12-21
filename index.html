@@ -2,44 +2,115 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Melo is an iPhone app for saving, editing, and listening to short sounds.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>melo: Your Sound Library</title>
+  <!-- Sends iPhones to the App Store and Android phones to Google Play. Keep it first. -->
+  <script src="/assets/store.js"></script>
+  <meta name="description" content="Loop, trim and playlist the short sounds you love, and play them offline. Get melo free on the App Store and Google Play.">
   <meta name="theme-color" content="#000000">
-  <title>Melo · Playlists for Sounds</title>
+  <link rel="canonical" href="https://getmelomusic.app/">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <style>
-    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #000; color: #fff; }
-    * { box-sizing: border-box; }
-    body { margin: 0; }
-    main { max-width: 42rem; margin: 0 auto; padding: clamp(3rem, 12vw, 8rem) 1.5rem 3rem; }
-    .wordmark { display: block; width: 7rem; height: auto; margin-bottom: 3rem; }
-    h1 { font-size: clamp(2.75rem, 8vw, 4.5rem); line-height: 1; letter-spacing: -.06em; margin: 0; }
-    p { font-size: 1.125rem; line-height: 1.6; color: rgb(255 255 255 / .78); margin: 1.25rem 0 1.75rem; }
-    .download { display: inline-block; color: #000; background: #fff; border-radius: 2rem; padding: .85rem 1.25rem; font-weight: 650; text-decoration: none; }
-    nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; border-top: 1px solid rgb(255 255 255 / .25); margin-top: 3.5rem; padding-top: 1.25rem; }
-    nav a { color: inherit; text-underline-offset: .2em; }
-    a:focus-visible { outline: 2px solid white; outline-offset: 5px; }
-    .android-pill { display: table; margin-top: 1rem; color: #fff; border: 1px solid rgb(255 255 255 / .25); border-radius: 2rem; padding: .5rem .95rem; font-size: .9375rem; font-weight: 600; text-decoration: none; }
-    .android-pill:hover { background: rgb(255 255 255 / .08); }
-  </style>
-  <script src="/assets/android-beta.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="melo">
+  <meta property="og:url" content="https://getmelomusic.app/">
+  <meta property="og:title" content="melo: Your Sound Library">
+  <meta property="og:description" content="Loop, trim and playlist the short sounds you love. Free on iPhone and Android.">
+  <meta property="og:image" content="https://getmelomusic.app/assets/og-melo.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="melo: never lose that sound.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home.css">
 </head>
 <body>
-  <main>
-    <img class="wordmark" src="melo-wordmark.png" alt="Melo">
-    <h1>Playlists for Sounds</h1>
-    <p>Save short sounds, trim them, and organize them into playlists you can listen to offline.</p>
-    <a class="download" href="https://apps.apple.com/us/app/melo-playlists-for-sounds/id6832818349">Get Melo on the App Store</a>
-    <a class="android-pill" href="/android/" data-keep-query data-waitlist-text="Android: join the beta →" data-open-text="Android beta is open →">Android: join the beta →</a>
-    <nav aria-label="Melo resources">
-      <a href="https://discord.gg/KR3XYutFT">Join the Discord</a>
+  <header>
+    <a href="/?web" aria-label="melo home"><img src="/assets/melo-wordmark-white.png" width="1026" height="252" alt="melo"></a>
+    <nav aria-label="Main">
+      <a href="https://discord.gg/KR3XYutFT">Discord</a>
       <a href="https://app.notion.com/p/melo-Support-418eef0f300780ce9f0ad433bdeba26d">Support</a>
-      <a href="https://app.notion.com/p/melo-Privacy-Policy-416eef0f300780c193a0e0b1880f3716">Privacy policy</a>
-      <a href="/terms/">Terms of Use</a>
-      <a href="/dmca/">Copyright &amp; DMCA</a>
     </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="pitch">
+        <h1>never lose<br>that sound.</h1>
+        <p>melo turns the short sounds you love into a real music library. Loop them, trim them and play them offline.</p>
+      <div class="stores">
+        <a class="store" data-store="ios" href="https://apps.apple.com/app/id6832818349"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg> App Store</a>
+        <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.svanski.melo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg> Google Play</a>
+      </div>
+        <div class="scan">
+          <img src="/assets/qr.svg" width="31" height="31" alt="QR code for getmelomusic.app">
+          <p><strong>Scan with your phone</strong><br>It opens the right store for you.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="phone front"><img src="/assets/screens/home.webp" width="660" height="1434" alt="A sound playing on loop in melo on iPhone"></div>
+        <div class="phone back"><img src="/assets/screens/android-playlist.webp" width="660" height="1467" alt="A gym playlist in melo on Android"></div>
+      </div>
+    </div>
+
+    <div class="wall">
+      <section class="tile blue wide">
+        <div class="copy">
+          <h2>find your<br>next sound.</h2>
+          <p>Discover is full of sounds other people have on loop. Save the ones you like and post your own.</p>
+        </div>
+        <div class="phone"><img src="/assets/screens/discover.webp" width="660" height="1434" alt="The Discover screen in melo, playing a gym phonk loop" loading="lazy"></div>
+      </section>
+      <section class="tile pink wide">
+        <div class="copy">
+          <h2>every mood<br>has a playlist.</h2>
+          <p>Gym, car, 3am. Sort your sounds into playlists and give each one its own cover.</p>
+        </div>
+        <div class="phone"><img src="/assets/screens/library.webp" width="660" height="1434" alt="The Library screen in melo, with gym, late night, edits and study playlists" loading="lazy"></div>
+      </section>
+      <section class="tile purple">
+        <div class="copy">
+          <h2>again.<br>and again.</h2>
+          <p>Play a sound five times or forever. melo cuts the silent ending, so the loop stays tight.</p>
+        </div>
+        <div class="phone"><img src="/assets/screens/android-loop.webp" width="660" height="1467" alt="Choosing how many times a sound plays in melo" loading="lazy"></div>
+      </section>
+      <section class="tile yellow">
+        <div class="copy">
+          <h2>sounds worth<br>keeping.</h2>
+          <p>Your library lives on your phone. No wifi needed at the gym.</p>
+        </div>
+        <div class="phone"><img src="/assets/screens/playlist.webp" width="660" height="1434" alt="A gym playlist with 12 sounds in melo" loading="lazy"></div>
+      </section>
+      <section class="tile orange">
+        <div class="copy">
+          <h2>hear it.<br>save it.</h2>
+          <p>Share a video or link to melo, or bring in sounds from your files and photos.</p>
+        </div>
+        <div class="phone"><img src="/assets/screens/import.webp" width="660" height="1434" alt="The Import screen in melo" loading="lazy"></div>
+      </section>
+    </div>
+
+    <section class="get">
+      <h2>get melo.</h2>
+      <p>Free on iPhone and Android.</p>
+      <div class="stores">
+        <a class="store" data-store="ios" href="https://apps.apple.com/app/id6832818349"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg> App Store</a>
+        <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.svanski.melo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg> Google Play</a>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <nav aria-label="Legal and help">
+      <a href="/privacy/">Privacy policy</a>
+      <a href="/terms/">Terms of use</a>
+      <a href="/dmca/">Copyright &amp; DMCA</a>
+      <a href="/delete-account/">Delete account</a>
+      <a href="mailto:support@getmelomusic.app">support@getmelomusic.app</a>
+    </nav>
+    <p>© 2026 melo. Only save content you have the right to use.</p>
+  </footer>
 </body>
 </html>
