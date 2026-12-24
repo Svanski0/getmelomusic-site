@@ -14,7 +14,7 @@
   <nav><a class="brand" href="../"><img src="../assets/icon.png" alt="">melo</a></nav>
   <main class="doc">
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated: December 16, 2026</p>
+    <p class="date">Last updated: December 24, 2026</p>
 
     <p>This policy explains what information melo ("the app", "we") collects on iPhone and Android, how it's used, who it's shared with, and your choices. melo lets you save audio from links you share into the app or from files on your device, then loop, trim and organize it into playlists, and browse and post sounds in Discover.</p>
 
@@ -28,7 +28,7 @@
 
     <h2>Accounts</h2>
     <p>You can use melo without signing in. The first time you open the app, melo creates an anonymous account on our backend (hosted by Supabase), identified only by a random account ID, so Discover and usage limits work.</p>
-    <p>You can optionally sign in with Apple or Google to make that account permanent. We receive the account identifier Apple or Google provides. We never receive your Apple or Google password, and we only receive your email address if Apple or Google shares it with us.</p>
+    <p>You can optionally sign in with Apple or Google to make that account permanent. We receive the account identifier Apple or Google provides. With Google we also receive your name, email address and profile picture link. With Apple we receive your email address only if Apple shares it with us. We never receive your Apple or Google password.</p>
     <p>In your profile you can add a username, display name, short bio and profile picture (a preset avatar or a photo you upload), and pick your "vibes" (music categories you like). Once you have a username, other melo users can find you by it and see your public profile: your username, display name, bio, profile picture, when you joined, your Discover posts and their like and save counts, your public playlists, how many people follow you and how many you follow, and whether you have melo+.</p>
 
     <h2>Discover</h2>
@@ -50,7 +50,17 @@
     <p>The free version of melo shows ads served by Google AdMob. To show and measure ads, Google may collect information such as your device's advertising identifier (on iPhone, only if you allow tracking when asked), IP address, approximate location derived from your IP, device and app information, ad interactions and diagnostic information. If you decline tracking or personalized ads, you may still see non-personalized ads. Users in the EEA, UK and Switzerland are asked for consent where required, and you can change your choice in the app's settings (Ad privacy choices). Learn more about how Google uses data at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. melo+ members don't see ads.</p>
 
     <h2>Purchases</h2>
-    <p>melo+ purchases are handled by Apple (App Store) on iPhone and Google Play on Android. We never receive your card or payment details. On Android, to confirm a purchase is genuine and still active, we send its purchase token to Google and store the product, its status, its expiry date and a one-way hash of the token, linked to your account. On iPhone, if you use backup and sync, we check the signed purchase record from Apple and store the product, its status, its expiry date and a one-way hash of the transaction ID, linked to your account.</p>
+    <p>melo+ purchases are handled by Apple (App Store) on iPhone and Google Play on Android. We never receive your card or payment details. On Android, to confirm a purchase is genuine and still active, we send its purchase token to Google and store the product, its status, its expiry date and a one-way hash of the token, linked to your account. On iPhone, to confirm a purchase, the app sends us Apple's signed purchase record, and we store the product, its status, its expiry date and a one-way hash of the transaction ID, linked to your account.</p>
+
+    <h2>How melo is used</h2>
+    <p>To run the daily free limit, fix problems and see what works, melo sends a few counts to our backend (hosted by Supabase), linked to your account ID (including the anonymous one):</p>
+    <ul>
+      <li>that a sound was imported, and how (for example a link, a file, Photos or Discover);</li>
+      <li>that an import failed, with the kind of reason (for example "offline") and where it was started;</li>
+      <li>that a sound was longer than the free length, how many seconds long it was and what you chose;</li>
+      <li>that a free trial was shown, tapped or started, and on which screen.</li>
+    </ul>
+    <p>We store the time with each count, and for most of them the app version and whether it was iPhone or Android. These counts never include the link, the sound or its title.</p>
 
     <h2>Notifications</h2>
     <p>melo's reminders (for example about an unfinished import or your weekly top sound) are scheduled on your device. You can turn them off in the app's settings or your phone's settings.</p>
